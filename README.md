@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/8cdceb9e-8fcb-48a0-a2b9-20ff969afdc0
 
 1. Clone the repository:
 
-git clone [https://github.com/your-username/tennis-match-analyzer.git](https://github.com/BimsaraS99/tennis-analyzer-YOLOv8)
+git clone [https://github.com/your-username/tennis-match-analyzer.git](https://github.com/Talent-King/tennis-analyzer-YOLOv8)
 
 2. Install the required dependencies:
 
@@ -56,10 +56,6 @@ python main.py
 - numpy==1.21.0
 - opencv-python==4.5.3.56
 - ultralytics==8.0.0
-
-## Used Datasets
-- Tennis bal detection : https://universe.roboflow.com/tennisball-3eqxr/tennis-ball-detection-qaxae/dataset/1
-- Tennis Court detection : https://universe.roboflow.com/tennistracker-dogbm/tennis-court-detection
 
 ## Contributing
 Contributions to improve the Tennis Match Analyzer are welcome. Please feel free to submit a Pull Request.
